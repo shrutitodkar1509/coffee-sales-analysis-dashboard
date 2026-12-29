@@ -42,6 +42,8 @@ An interactive **Microsoft Excel** dashboard built to analyze coffee sales perfo
 ### 3. Country-Wise Sales Distribution
 - **United States** leads total sales by a wide margin (over **$35,000**), followed by **Ireland** and the **United Kingdom**.
 
+![Sales By Country](ScreenShots/sales_by_country.png)
+
 ### 4. Top 5 Customers
 - Ranks the highest-value customers: **Allis Wilmore**, **Brenn Dundredge**, **Terri Farra**, **Nealson Cuttler**, and **Don Flintiff**.
 
